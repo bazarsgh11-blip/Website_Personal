@@ -1,8 +1,7 @@
 # Website_Personal
 Web
-<!DOCTYPE html>
 <html lang="id">
-<head>
+<B A Z A R>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portofolio Operasional Ritel & Kepemimpinan Tim</title>

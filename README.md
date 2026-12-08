@@ -1,10 +1,11 @@
 # Website_Personal
 Web
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>B A Z A R - Portofolio Operasional Ritel & Kepemimpinan Tim</title>
+  <title>Bazar — Portofolio Operasional Ritel &amp; Kepemimpinan Tim</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -64,7 +65,7 @@ Web
 <body>
   <div class="container">
     <header>
-      <h1>[Nama Lengkap Anda]</h1>
+      <h1>Bazar</h1>
       <div class="subtitle">Supervisor &amp; Asisten Kepala Toko — Operasional Ritel</div>
       <div class="meta">Pematangsiantar, Sumatera Utara &bull; 8+ Tahun Pengalaman Ritel &bull; 6+ Tahun Kepemimpinan Tim</div>
     </header>
@@ -107,21 +108,4 @@ Web
       <ul>
         <li><strong>Pendidikan:</strong> SMK Negeri 2 Pematangsiantar — Teknik Instalasi Tenaga Listrik (2014–2017).</li>
         <li><strong>Organisasi:</strong> Aktif di Pramuka, Paskibra, dan Pecinta Alam — melatih kedisiplinan, koordinasi tim, ketelitian prosedural, serta pemecahan masalah lapangan.</li>
-        <li><strong>Pengembangan Diri:</strong> Mengasah kepemimpinan lantai toko, pengendalian stok dan akurasi laporan (Microsoft Excel &amp; Word), serta adaptasi sistem kerja digital.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Keahlian Utama</h2>
-      <div class="tags">
-        <span class="tag">Operasional Lantai Toko</span>
-        <span class="tag">Kepemimpinan &amp; Shift Scheduling</span>
-        <span class="tag">Stock Opname &amp; Shrinkage Control</span>
-        <span class="tag">Rekonsiliasi Kas POS</span>
-        <span class="tag">Visual Merchandising &amp; SOP</span>
-        <span class="tag">Microsoft Excel &amp; Word</span>
-      </div>
-    </section>
-  </div>
-</body>
-</html>
+        <li><strong>Peng

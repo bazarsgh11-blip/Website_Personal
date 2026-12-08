@@ -4,7 +4,7 @@ Web
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <B A Z A R>Portofolio Operasional Ritel & Kepemimpinan Tim</title>
+  <title>B A Z A R - Portofolio Operasional Ritel & Kepemimpinan Tim</title>
   <style>
     :root {
       --bg: #f8fafc;
